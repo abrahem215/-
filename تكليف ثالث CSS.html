@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تكليف ثالث CSS</title>
+    <style>
+        ul li {
+            color: black;
+        }
+        
+        li:first-child {
+            font-weight: bold;
+        }
+        
+        li:hover {
+            color: blue;
+            cursor: pointer;       
+        }
+        
+        .box {
+            border: 2px solid #333; 
+            width: 300px;
+
+        }
+
+        .box::before {
+            content: "⭐";
+        }
+    </style>
+</head>
+<body>
+    <h1>تكليف ثالث CSS CSS</h1>
+    
+    <h2>قائمة العناصر: </h2>
+    <ul>
+        <li>هيثم</li>
+        <li>إبراهيم</li>
+        <li>عبدالرزاق</li>
+        <li>دحوم</li>
+        <li>عنصر خامس مدري</li>
+    </ul>
+    
+    <div class="box">
+        اهلن السلام عليكم، مدري ايش اقول بس بين اكتب عشان التكليف وبس
+    </div>
+</body>
+</html>
